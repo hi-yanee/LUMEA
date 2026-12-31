@@ -6,3 +6,6 @@ deploy/
 
 # 사이트에서 쓰지 않는 원본 영상 (웹용 사본: assets/videos/product-film.mp4)
 assets/제품 영상.mp4
+
+# Claude Code 확장 기능이 만드는 로컬 작업 기록 (세션 정보·로컬 경로 포함)
+.omc/
